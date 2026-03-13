@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37012.4 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Enterprise Resource Booking & Operations System", "Enterprise Resource Booking & Operations System\Enterprise Resource Booking & Operations System.csproj", "{B58B3797-0E78-4D52-8914-B5C253789F6F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BoookingSystemLibrary", "BoookingSystemLibrary\BoookingSystemLibrary.csproj", "{DA395AD3-7751-4FD0-BB3F-7B06B8860A7E}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B58B3797-0E78-4D52-8914-B5C253789F6F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B58B3797-0E78-4D52-8914-B5C253789F6F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B58B3797-0E78-4D52-8914-B5C253789F6F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B58B3797-0E78-4D52-8914-B5C253789F6F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DA395AD3-7751-4FD0-BB3F-7B06B8860A7E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DA395AD3-7751-4FD0-BB3F-7B06B8860A7E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DA395AD3-7751-4FD0-BB3F-7B06B8860A7E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DA395AD3-7751-4FD0-BB3F-7B06B8860A7E}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {E8B55951-9DFE-49BC-B74E-C9B405039F45}
+	EndGlobalSection
+EndGlobal
