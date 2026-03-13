@@ -17,8 +17,10 @@ namespace BoookingSystemLibrary.Models.User
         public bool IsActive { get; set; }
         public int RoleId { get; set; }
         public Role Role { get; set; }
+        // one role belongs to one user
 
         public List<Booking> Bookings { get; set; }
+        //one role has many bookings
         public List<AuditLog.AuditLog> AuditLogs { get; set; }
     }
 }
