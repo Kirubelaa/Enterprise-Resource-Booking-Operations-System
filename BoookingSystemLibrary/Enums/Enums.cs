@@ -68,6 +68,15 @@ namespace BoookingSystemLibrary.Enums
             Completed = 2,
             Cancelled = 3
         }
+        public enum AuditingAction
+        {
+            Create = 0,
+            Update = 1,
+            Delete = 2,
+            Approve = 3,
+            Login = 4,
+            Logout = 5
+        }
 
 
     }
