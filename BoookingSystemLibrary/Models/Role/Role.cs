@@ -11,5 +11,6 @@ namespace BoookingSystemLibrary.Models
         public string Name { get; set; }
         public string Description { get; set; }
         public List<User.User> Users { get; set; }
+        // one role has many users
     }
 }
