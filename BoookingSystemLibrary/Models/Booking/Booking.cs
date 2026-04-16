@@ -12,7 +12,6 @@ namespace BoookingSystemLibrary.Models.Bookings
 {
     public class Booking : BaseEntity.BaseEntity
     {
-        //KEY       
         public required string BookingNumber { get; set; }
         //Fk
         public int CustomerId { get; set; }
